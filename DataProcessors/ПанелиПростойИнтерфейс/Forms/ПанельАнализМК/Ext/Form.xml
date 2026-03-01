@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Анализ</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаДеньги" id="310">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Денежные средства</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа деньги</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаДеньгиРасширеннаяПодсказка" id="311"/>
+			<ChildItems>
+				<LabelDecoration name="ОстаткиДенежныхСредств" id="315">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ОстаткиДенежныхСредств.Команда.ОстаткиДенежныхСредств&gt;Остатки&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОстаткиДенежныхСредствКонтекстноеМеню" id="316"/>
+					<ExtendedTooltip name="ОстаткиДенежныхСредствРасширеннаяПодсказка" id="317"/>
+				</LabelDecoration>
+				<LabelDecoration name="ПоступленияДенежныхСредств" id="318">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ПоступленияДенежныхСредств.Команда.ПоступленияДенежныхСредств&gt;Поступления&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПоступленияДенежныхСредствКонтекстноеМеню" id="319"/>
+					<ExtendedTooltip name="ПоступленияДенежныхСредствРасширеннаяПодсказка" id="320"/>
+				</LabelDecoration>
+				<LabelDecoration name="РасходыДенежныхСредств" id="321">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.РасходыДенежныхСредств.Команда.РасходыДенежныхСредств&gt;Расходы&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="РасходыДенежныхСредствКонтекстноеМеню" id="322"/>
+					<ExtendedTooltip name="РасходыДенежныхСредствРасширеннаяПодсказка" id="323"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПродажи" id="302">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продажи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа АУСН</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаПродажиРасширеннаяПодсказка" id="303"/>
+			<ChildItems>
+				<LabelDecoration name="ПродажиПоКонтрагентам" id="312">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.Продажи.Команда.ПродажиПоКонтрагентам&gt;По контрагентам&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПродажиПоКонтрагентамКонтекстноеМеню" id="313"/>
+					<ExtendedTooltip name="ПродажиПоКонтрагентамРасширеннаяПодсказка" id="314"/>
+				</LabelDecoration>
+				<LabelDecoration name="ПродажиПоНоменклатуре" id="371">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.Продажи.Команда.ПродажиПоНоменклатуре&gt;По номенклатуре&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПродажиПоНоменклатуреКонтекстноеМеню" id="372"/>
+					<ExtendedTooltip name="ПродажиПоНоменклатуреРасширеннаяПодсказка" id="373"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаВзаиморасчеты" id="300">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Взаиморасчеты с контрагентами</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа взаиморасчеты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаВзаиморасчетыРасширеннаяПодсказка" id="301"/>
+			<ChildItems>
+				<LabelDecoration name="ЗадолженностьПокупателей" id="374">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ЗадолженностьПокупателей.Команда.ЗадолженностьПокупателей&gt;Задолженность покупателей&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЗадолженностьПокупателейКонтекстноеМеню" id="375"/>
+					<ExtendedTooltip name="ЗадолженностьПокупателейРасширеннаяПодсказка" id="376"/>
+				</LabelDecoration>
+				<LabelDecoration name="ЗадолженностьПокупателейПоСрокамДолга" id="377">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ЗадолженностьПокупателейПоСрокамДолга.Команда.ЗадолженностьПокупателейПоСрокамДолга&gt;Задолженность покупателей по срокам долга&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЗадолженностьПокупателейПоСрокамДолгаКонтекстноеМеню" id="378"/>
+					<ExtendedTooltip name="ЗадолженностьПокупателейПоСрокамДолгаРасширеннаяПодсказка" id="379"/>
+				</LabelDecoration>
+				<LabelDecoration name="НеоплаченныеСчетаПокупателям" id="380">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.АнализНеоплаченныхСчетовПокупателям.Команда.НеоплаченныеСчетаПокупателям&gt;Счета, неоплаченные покупателями&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НеоплаченныеСчетаПокупателямКонтекстноеМеню" id="381"/>
+					<ExtendedTooltip name="НеоплаченныеСчетаПокупателямРасширеннаяПодсказка" id="382"/>
+				</LabelDecoration>
+				<LabelDecoration name="ЗадолженностьПоставщикам" id="368">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ЗадолженностьПоставщикам.Команда.ЗадолженностьПоставщикам&gt;Задолженность поставщикам&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЗадолженностьПоставщикамКонтекстноеМеню" id="369"/>
+					<ExtendedTooltip name="ЗадолженностьПоставщикамРасширеннаяПодсказка" id="370"/>
+				</LabelDecoration>
+				<LabelDecoration name="ЗадолженностьПоставщикамПоСрокамДолга" id="336">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ЗадолженностьПоставщикамПоСрокамДолга.Команда.ЗадолженностьПоставщикамПоСрокамДолга&gt;Задолженность поставщикам по срокам долга&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЗадолженностьПоставщикамПоСрокамДолгаКонтекстноеМеню" id="337"/>
+					<ExtendedTooltip name="ЗадолженностьПоставщикамПоСрокамДолгаРасширеннаяПодсказка" id="338"/>
+				</LabelDecoration>
+				<LabelDecoration name="НеоплаченныеСчетаПоставщикам" id="342">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.АнализНеоплаченныхСчетовПоставщиков.Команда.НеоплаченныеСчетаПоставщиков&gt;Счета, неоплаченные поставщикам&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НеоплаченныеСчетаПоставщикамКонтекстноеМеню" id="343"/>
+					<ExtendedTooltip name="НеоплаченныеСчетаПоставщикамРасширеннаяПодсказка" id="344"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСклад" id="345">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа АУСН</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаСкладРасширеннаяПодсказка" id="346"/>
+			<ChildItems>
+				<LabelDecoration name="ОстаткиТоваров" id="347">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ОстаткиТоваров.Команда.ОстаткиТоваров&gt;Остатки товаров&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОстаткиТоваровКонтекстноеМеню" id="348"/>
+					<ExtendedTooltip name="ОстаткиТоваровРасширеннаяПодсказка" id="349"/>
+				</LabelDecoration>
+				<LabelDecoration name="ОстаткиТовароПоСрокамХранения" id="359">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ОстаткиТоваровПоСрокамХранения.Команда.ОстаткиТоваровПоСрокамХранения&gt;Остатки товаров по срокам хранения&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОстаткиТовароПоСрокамХраненияКонтекстноеМеню" id="360"/>
+					<ExtendedTooltip name="ОстаткиТовароПоСрокамХраненияРасширеннаяПодсказка" id="361"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаАнализ" id="97">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Анализ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа анализ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаАнализРасширеннаяПодсказка" id="98"/>
+			<ChildItems>
+				<LabelDecoration name="ДоходыИРасходы" id="362">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ДоходыРасходы.Команда.ДоходыРасходы&gt;Доходы и расходы&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДоходыИРасходыКонтекстноеМеню" id="363"/>
+					<ExtendedTooltip name="ДоходыИРасходыРасширеннаяПодсказка" id="364"/>
+				</LabelDecoration>
+				<LabelDecoration name="ВаловаяПрибыль" id="365">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/Отчет.ВаловаяПрибыль.Команда.ВаловаяПрибыль&gt;Валовая прибыль и рентабельность продаж&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВаловаяПрибыльКонтекстноеМеню" id="366"/>
+					<ExtendedTooltip name="ВаловаяПрибыльРасширеннаяПодсказка" id="367"/>
+				</LabelDecoration>
+				<LabelDecoration name="ФинансовыйАнализ" id="261">
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ФинансовыйАнализ&gt;Финансовый анализ&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ФинансовыйАнализКонтекстноеМеню" id="262"/>
+					<ExtendedTooltip name="ФинансовыйАнализРасширеннаяПодсказка" id="263"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПанелиПростойИнтерфейс</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+</Form>
